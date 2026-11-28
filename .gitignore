@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.env
+**/.terraform/
+*.tfstate*
+*.tfplan
+*.tfvars
+__pycache__/
